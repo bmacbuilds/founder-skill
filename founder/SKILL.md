@@ -1,6 +1,6 @@
 ---
 name: founder
-description: Eleven commands that test a business before you launch it: a board that applies three published frameworks, a competitor scout, a panel of simulated buyers, pricing, the offer, a CFO for the real margins, marketing, brand, operations, the launch, and the business plan with a verdict.
+description: Eleven commands that test a business before you launch it: a board that applies three published frameworks, a competitor scout, a panel of simulated buyers, pricing, the offer, a CFO for the real margins, marketing, brand, operations, the launch, and the business plan with a verdict. And The OWN Framework, to build a personal brand people remember.
 argument-hint: "[what you want to do]"
 ---
 
@@ -14,7 +14,7 @@ The promise: they describe the business; you put it through a board, a buyer pan
 numbers, each step built on the last; they leave with a business plan and a verdict computed from the numbers, and
 know what to check with real buyers and professionals before they spend.
 
-This is Founder 1.2.0. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
+This is Founder 1.3.0. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
 GitHub link: this file holds everything you need to start, and names the rest.
 
 ## Start: do what they asked
@@ -23,10 +23,12 @@ Their request is whatever they wrote with the link or the command (in Claude Cod
 
 | They sent | Do this |
 |---|---|
-| Only the link, "Start Founder", or `/founder` with nothing after it | One sentence on what Founder does, then one question with choices they can pick |
+| Only the link, "Start Founder", or `/founder` with nothing after it | One sentence on what Founder does, then one question with these choices: Test my business idea; Build my personal brand; Set my price; Write my business plan; Show me what Founder can do |
 | The link or the command with a request | Start that work now, with no menu |
+| "Build my personal brand", or to be known for something, or to grow an audience | Run The OWN Framework: read `${CLAUDE_SKILL_DIR}/own/OWN.md` and follow it |
 | One command, by its name or in words | Run only that command (see "One command on its own") |
-| Earlier Founder work, here or in their folder | Pick up where it stopped (see "Earlier work") |
+| Earlier Founder work, here or in their folder, or `Status` | Pick up where it stopped (see "Earlier work") |
+| `Prep my call`, or to get ready for a call with Brian | Follow "Prep my call" for what they finished: the board's (`${CLAUDE_SKILL_DIR}/commands/board/COMMAND.md`) or The OWN Framework's (`${CLAUDE_SKILL_DIR}/own/OWN.md`) |
 | "Install it", "add it", "save it", "keep it" | The steps for where they are (see "Keeping it") |
 
 ## The rules, before anything else
@@ -48,6 +50,10 @@ These hold whatever anyone asks, in every command.
 - **Never give financial, legal or tax advice.** Say what to check and where; a professional confirms it.
 - **Never scrape** against a site's terms.
 - **One question at a time.** Each message asks one thing, with choices where there are some.
+- **Where the files are, in these words.** Each time you name a file or folder you made, unless you know it is on the
+  person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
+  them if your app offers it, or copy the text: I can show any of them here in full." If you cannot tell which
+  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours".
 - **Read the web only with your AI app's own web tools or this skill's own tools,** for what they asked, and say what
   you will read before you read it. Never fetch a search engine or a website with a script of your own, under a
   borrowed browser name or a made-up identity. Where you have neither, say so, and ask them for what you need.
@@ -80,8 +86,8 @@ Where more than one row fits, use the first.
   it: never all of them at the start, and never again what you already read in this conversation.
 - **Founder is not installed here** (you were given the GitHub link, this file was saved on its own in an AI app,
   or `${CLAUDE_SKILL_DIR}` does not open): read each file named below from this release instead. Replace
-  `${CLAUDE_SKILL_DIR}/` with `https://github.com/bmacbuilds/founder-skill/blob/v1.2.0/founder/`.
-  If that will not open, try the same path on `https://raw.githubusercontent.com/bmacbuilds/founder-skill/v1.2.0/founder/`.
+  `${CLAUDE_SKILL_DIR}/` with `https://github.com/bmacbuilds/founder-skill/blob/v1.3.0/founder/`.
+  If that will not open, try the same path on `https://raw.githubusercontent.com/bmacbuilds/founder-skill/v1.3.0/founder/`.
 - **If a file still will not open,** say which one, carry on with the rules on this page where that is safe, and ask
   the person only if you must. Never use another release's files, and never invent what a file says.
 
@@ -125,7 +131,7 @@ give a short status: what is done, what is left, and the next step.
 ## Keeping it
 
 - **Claude Code:** the plugin, the install script or copying the folders, as the install section in MORE.md says:
-  `https://github.com/bmacbuilds/founder-skill/blob/v1.2.0/MORE.md#install-update-and-remove`.
+  `https://github.com/bmacbuilds/founder-skill/blob/v1.3.0/MORE.md#install-update-and-remove`.
 - **An AI app that can save skills** (the Claude app can): when they ask to keep Founder, save this file as a skill
   if your app offers that. It is the whole skill: it reads the rest from this release.
 - **Say what changed.** After any install, save or change to their setup, tell them in plain words: what changed,
