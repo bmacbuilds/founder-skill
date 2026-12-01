@@ -10,6 +10,6 @@ Test a business before you launch it, in Claude or ChatGPT: a board, simulated b
 4. **Write my business plan.** Bring what you have, even rough notes.
 5. **Show me what Founder can do.**
 
-Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/founder-skill/v1.3.0/founder/SKILL.md
+Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/founder-skill/v1.4.0/founder/SKILL.md
 
 Free and open source, by Brian MacDonald. Everything else, and how to install it in Claude Code: [MORE.md](MORE.md).
