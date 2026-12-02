@@ -12,6 +12,8 @@ description: >-
 
 # Test it on a panel of buyers
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/founder-skill
+
 The craziest part of the pack. Instead of guessing whether people will buy, you
 ask a hundred of them, each one a sub-agent playing a specific buyer drawn from
 your target customer. You are the moderator. You never answer for a buyer.

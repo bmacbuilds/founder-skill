@@ -12,6 +12,8 @@ description: >-
 
 # Run the numbers
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/founder-skill
+
 The person who asks "and what does that cost?" Margins decide whether a good idea
 is a business. This skill finds them, with every number traceable to an input.
 

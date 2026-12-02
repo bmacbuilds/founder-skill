@@ -11,6 +11,8 @@ description: >-
 
 # Set the price
 
+**Needs the full install:** the scripts named here are not in this plugin. When the work needs one, tell the person it needs the full install: https://github.com/bmacbuilds/founder-skill
+
 Price is the fastest lever on the margin and the one founders guess most. This
 skill sets it from three things you can check: what buyers said, what competitors
 charge, and what the business needs to earn.
