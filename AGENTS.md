@@ -1,6 +1,6 @@
 # Founder
 
-**Eleven commands that test a business before you launch it: a board that applies three published frameworks, a competitor scout, a panel of simulated buyers, pricing, the offer, a CFO for the real margins, marketing, brand, operations, the launch, and the business plan with a verdict.** Free and open source, for Claude and ChatGPT. Version 1.4.0.
+**Eleven commands that test a business before you launch it: a board that applies three published frameworks, a competitor scout, a panel of simulated buyers, pricing, the offer, a CFO for the real margins, marketing, brand, operations, the launch, and the business plan with a verdict.** Free and open source, for Claude and ChatGPT. Version 1.5.0.
 
 ## Use it right here
 
@@ -13,7 +13,7 @@ Paste this link into Claude or ChatGPT, then pick one, or say what you want in y
 5. **Show me what Founder can do.**
 
 Founder's instructions are one plain text file, if you want to read them first:
-https://raw.githubusercontent.com/bmacbuilds/founder-skill/v1.4.0/founder/SKILL.md
+https://raw.githubusercontent.com/bmacbuilds/founder-skill/v1.5.0/founder/SKILL.md
 
 No sign-up, no install and nothing sent to us.
 
