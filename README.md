@@ -2,6 +2,8 @@
 
 Test a business before you launch it, in Claude or ChatGPT: a board, simulated buyers, pricing, real margins and a plan with a verdict.
 
+Part of the Ownbox Free Skills Library: https://www.ownbox.io/free-skills
+
 ## What would you like to do?
 
 1. **Test my business idea.** One sentence about it is enough to start.
@@ -10,7 +12,7 @@ Test a business before you launch it, in Claude or ChatGPT: a board, simulated b
 4. **Write my business plan.** Bring what you have, even rough notes.
 5. **Show me what Founder can do.**
 
-Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/founder-skill/v1.5.0/founder/SKILL.md
+Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/founder-skill/v1.6.0/founder/SKILL.md
 
 **What it sends:** nothing to us. Founder has no server, no account, no analytics and no tracking.
 
