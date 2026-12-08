@@ -1,9 +1,9 @@
 {
   "name": "founder",
   "displayName": "Founder",
-  "privacyPolicyUrl": "https://github.com/bmacbuilds/founder-skill/blob/v1.6.1/plugin/PRIVACY.md",
+  "privacyPolicyUrl": "https://github.com/bmacbuilds/founder-skill/blob/v1.6.2/plugin/PRIVACY.md",
   "description": "Eleven commands that test a business before you launch it: a board that applies three published frameworks, a competitor scout, a panel of simulated buyers, pricing, the offer, a CFO for the real margins, marketing, brand, operations, the launch, and the business plan with a verdict.",
-  "version": "1.6.1",
+  "version": "1.6.2",
   "author": {
     "name": "Brian MacDonald",
     "url": "https://github.com/bmacbuilds"

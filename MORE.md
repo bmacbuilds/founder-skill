@@ -1,6 +1,6 @@
 # Founder
 
-**Eleven commands that test a business before you launch it: a board that applies three published frameworks, a competitor scout, a panel of simulated buyers, pricing, the offer, a CFO for the real margins, marketing, brand, operations, the launch, and the business plan with a verdict.** Free and open source, for Claude and ChatGPT. Version 1.6.1.
+**Eleven commands that test a business before you launch it: a board that applies three published frameworks, a competitor scout, a panel of simulated buyers, pricing, the offer, a CFO for the real margins, marketing, brand, operations, the launch, and the business plan with a verdict.** Free and open source, for Claude and ChatGPT. Version 1.6.2.
 
 No sign-up, no install and nothing sent to us.
 
@@ -10,17 +10,17 @@ the table links each one's own instructions.
 <!-- directory:start (written by scripts/sync.py) -->
 | What it does | Ask for | Command | Its instructions |
 | --- | --- | --- | --- |
-| **Put the idea to a board** | Put my business idea to a board | `/founder-board` | [board](https://github.com/bmacbuilds/founder-skill/blob/v1.6.1/founder-board/SKILL.md) |
-| **Map the competitors** | Who am I up against? | `/founder-competitors` | [competitors](https://github.com/bmacbuilds/founder-skill/blob/v1.6.1/founder-competitors/SKILL.md) |
-| **Test it on a panel of buyers** | Test my idea on a panel of buyers | `/founder-consumer` | [consumer](https://github.com/bmacbuilds/founder-skill/blob/v1.6.1/founder-consumer/SKILL.md) |
-| **Set the price** | What should I charge? | `/founder-pricing` | [pricing](https://github.com/bmacbuilds/founder-skill/blob/v1.6.1/founder-pricing/SKILL.md) |
-| **Build the offer** | Build my offer | `/founder-offer` | [offer](https://github.com/bmacbuilds/founder-skill/blob/v1.6.1/founder-offer/SKILL.md) |
-| **Run the numbers** | Run the numbers on my business | `/founder-cfo` | [cfo](https://github.com/bmacbuilds/founder-skill/blob/v1.6.1/founder-cfo/SKILL.md) |
-| **Plan the marketing** | Plan my launch marketing | `/founder-marketing` | [marketing](https://github.com/bmacbuilds/founder-skill/blob/v1.6.1/founder-marketing/SKILL.md) |
-| **Name and brand it** | Name and brand my business | `/founder-brand` | [brand](https://github.com/bmacbuilds/founder-skill/blob/v1.6.1/founder-brand/SKILL.md) |
-| **Plan the operations** | Plan how the business runs day to day | `/founder-ops` | [ops](https://github.com/bmacbuilds/founder-skill/blob/v1.6.1/founder-ops/SKILL.md) |
-| **Plan the launch** | Plan my launch | `/founder-launch` | [launch](https://github.com/bmacbuilds/founder-skill/blob/v1.6.1/founder-launch/SKILL.md) |
-| **Write the business plan** | Write my business plan | `/founder-plan` | [plan](https://github.com/bmacbuilds/founder-skill/blob/v1.6.1/founder-plan/SKILL.md) |
+| **Put the idea to a board** | Put my business idea to a board | `/founder-board` | [board](https://github.com/bmacbuilds/founder-skill/blob/v1.6.2/founder-board/SKILL.md) |
+| **Map the competitors** | Who am I up against? | `/founder-competitors` | [competitors](https://github.com/bmacbuilds/founder-skill/blob/v1.6.2/founder-competitors/SKILL.md) |
+| **Test it on a panel of buyers** | Test my idea on a panel of buyers | `/founder-consumer` | [consumer](https://github.com/bmacbuilds/founder-skill/blob/v1.6.2/founder-consumer/SKILL.md) |
+| **Set the price** | What should I charge? | `/founder-pricing` | [pricing](https://github.com/bmacbuilds/founder-skill/blob/v1.6.2/founder-pricing/SKILL.md) |
+| **Build the offer** | Build my offer | `/founder-offer` | [offer](https://github.com/bmacbuilds/founder-skill/blob/v1.6.2/founder-offer/SKILL.md) |
+| **Run the numbers** | Run the numbers on my business | `/founder-cfo` | [cfo](https://github.com/bmacbuilds/founder-skill/blob/v1.6.2/founder-cfo/SKILL.md) |
+| **Plan the marketing** | Plan my launch marketing | `/founder-marketing` | [marketing](https://github.com/bmacbuilds/founder-skill/blob/v1.6.2/founder-marketing/SKILL.md) |
+| **Name and brand it** | Name and brand my business | `/founder-brand` | [brand](https://github.com/bmacbuilds/founder-skill/blob/v1.6.2/founder-brand/SKILL.md) |
+| **Plan the operations** | Plan how the business runs day to day | `/founder-ops` | [ops](https://github.com/bmacbuilds/founder-skill/blob/v1.6.2/founder-ops/SKILL.md) |
+| **Plan the launch** | Plan my launch | `/founder-launch` | [launch](https://github.com/bmacbuilds/founder-skill/blob/v1.6.2/founder-launch/SKILL.md) |
+| **Write the business plan** | Write my business plan | `/founder-plan` | [plan](https://github.com/bmacbuilds/founder-skill/blob/v1.6.2/founder-plan/SKILL.md) |
 <!-- directory:end -->
 
 ## Install, update and remove
@@ -54,25 +54,25 @@ Then type `/founder`. If another skill already uses that name, type `/founder:fo
 **Mac or Linux.** Paste this into Terminal:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/bmacbuilds/founder-skill/v1.6.1/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/bmacbuilds/founder-skill/v1.6.2/install.sh | bash
 ```
 
 **Windows.** Paste this into PowerShell:
 
 ```powershell
-irm https://raw.githubusercontent.com/bmacbuilds/founder-skill/v1.6.1/install.ps1 -OutFile "$env:TEMP\founder-install.ps1"; powershell -ExecutionPolicy Bypass -File "$env:TEMP\founder-install.ps1"
+irm https://raw.githubusercontent.com/bmacbuilds/founder-skill/v1.6.2/install.ps1 -OutFile "$env:TEMP\founder-install.ps1"; powershell -ExecutionPolicy Bypass -File "$env:TEMP\founder-install.ps1"
 ```
 
-You can read the [Mac and Linux installer](https://github.com/bmacbuilds/founder-skill/blob/v1.6.1/install.sh) or the
-[Windows installer](https://github.com/bmacbuilds/founder-skill/blob/v1.6.1/install.ps1) first. Each adds Founder's own folders to
+You can read the [Mac and Linux installer](https://github.com/bmacbuilds/founder-skill/blob/v1.6.2/install.sh) or the
+[Windows installer](https://github.com/bmacbuilds/founder-skill/blob/v1.6.2/install.ps1) first. Each adds Founder's own folders to
 your Claude Code skills and changes nothing else, and never replaces a skill that is not Founder without asking you.
 
 Then open Claude Code and type `/founder`.
 
-**Update** to this version, 1.6.1 (Mac or Linux):
+**Update** to this version, 1.6.2 (Mac or Linux):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/bmacbuilds/founder-skill/v1.6.1/install.sh | bash -s -- --update
+curl -fsSL https://raw.githubusercontent.com/bmacbuilds/founder-skill/v1.6.2/install.sh | bash -s -- --update
 ```
 
 On Windows, add ` -Update` to the end of the Windows install line.
@@ -80,7 +80,7 @@ On Windows, add ` -Update` to the end of the Windows install line.
 **Another skill already uses `/founder`?** Install Founder as `/bmac-founder` instead:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/bmacbuilds/founder-skill/v1.6.1/install.sh | bash -s -- --name bmac-founder
+curl -fsSL https://raw.githubusercontent.com/bmacbuilds/founder-skill/v1.6.2/install.sh | bash -s -- --name bmac-founder
 ```
 
 On Windows, add ` -Name bmac-founder` to the end of the Windows install line.
@@ -88,10 +88,10 @@ On Windows, add ` -Name bmac-founder` to the end of the Windows install line.
 **Remove it.** Nothing you made with it is ever touched.
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/bmacbuilds/founder-skill/v1.6.1/uninstall.sh | bash
+curl -fsSL https://raw.githubusercontent.com/bmacbuilds/founder-skill/v1.6.2/uninstall.sh | bash
 ```
 
-On Windows, run [uninstall.ps1](https://github.com/bmacbuilds/founder-skill/blob/v1.6.1/uninstall.ps1) the same way as the installer.
+On Windows, run [uninstall.ps1](https://github.com/bmacbuilds/founder-skill/blob/v1.6.2/uninstall.ps1) the same way as the installer.
 
 </details>
 
@@ -112,9 +112,24 @@ To use it in one project only, copy the same folders into that project's `.claud
 <details>
 <summary><b>Keep it in the Claude app</b></summary>
 
-Ask Claude to save Founder as a skill. It saves the main instructions to your Claude account, and they read every
-other file from their own release. A saved copy does not update itself: to update it, ask Claude to save it again from
-this page. To remove it, delete it in Claude's skill settings.
+Claude can't save a skill to your account by itself, so you add it once:
+
+1. Download [founder.zip](https://github.com/bmacbuilds/founder-skill/releases/download/v1.6.2/founder.zip).
+2. In Claude, open **Customize → Skills → Upload** and choose that file.
+
+On a phone, you can instead start a new chat, paste that link, say "Download this and install it as a skill",
+then tap Save. It does not update itself: to update it, do the same with the newest founder.zip. To remove it,
+delete it in Claude's skill settings.
+
+</details>
+
+<details>
+<summary><b>Keep it in ChatGPT</b></summary>
+
+On a ChatGPT Business, Enterprise, Healthcare or Edu plan, ChatGPT takes the same founder.zip: open **Plugins**, the
+**Skills** tab, then **Add → Upload from your computer**, and choose the file. ChatGPT checks it first; most skills
+are ready right away. OpenAI does not offer skill uploads on Free, Plus or Pro yet ([OpenAI's page](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)): there,
+paste this page's link into a new chat whenever you want Founder.
 
 </details>
 
@@ -149,7 +164,7 @@ this page. To remove it, delete it in Claude's skill settings.
 
 ## Free and open source
 
-Built by **[Brian MacDonald](https://github.com/bmacbuilds)**. [MIT license](https://github.com/bmacbuilds/founder-skill/blob/v1.6.1/LICENSE) · [Third-party notices](https://github.com/bmacbuilds/founder-skill/blob/v1.6.1/NOTICE)
+Built by **[Brian MacDonald](https://github.com/bmacbuilds)**. [MIT license](https://github.com/bmacbuilds/founder-skill/blob/v1.6.2/LICENSE) · [Third-party notices](https://github.com/bmacbuilds/founder-skill/blob/v1.6.2/NOTICE)
 
 Founder is free. Any usage limits or plan requirements are those of the AI app you use. This project is not
 affiliated with Anthropic or OpenAI; Claude and ChatGPT are trademarks of their owners.

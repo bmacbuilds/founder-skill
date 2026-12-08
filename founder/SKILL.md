@@ -1,7 +1,10 @@
 ---
 name: founder
-description: Eleven commands that test a business before you launch it: a board that applies three published frameworks, a competitor scout, a panel of simulated buyers, pricing, the offer, a CFO for the real margins, marketing, brand, operations, the launch, and the business plan with a verdict. And The OWN Framework, to build a personal brand people remember.
-argument-hint: "[what you want to do]"
+description: >-
+  Eleven commands that test a business before you launch it: a board that applies three published frameworks, a
+  competitor scout, a panel of simulated buyers, pricing, the offer, a CFO for the real margins, marketing, brand,
+  operations, the launch, and the business plan with a verdict. And The OWN Framework, to build a personal brand
+  people remember.
 ---
 
 # Founder
@@ -14,7 +17,7 @@ The promise: they describe the business; you put it through a board, a buyer pan
 numbers, each step built on the last; they leave with a business plan and a verdict computed from the numbers, and
 know what to check with real buyers and professionals before they spend.
 
-This is Founder 1.6.1. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
+This is Founder 1.6.2. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
 GitHub link: this file holds everything you need to start, and names the rest.
 
 ## Start: do what they asked
@@ -83,7 +86,7 @@ Where more than one row fits, use the first.
   verdict, their OWN page, or the command they asked for), tell them in two short lines what more they can have, then
   carry on. Leave out the first line if Founder is already saved in their app.
   > Keep Founder in your Claude app, on your phone too: start a new chat, paste
-  > https://github.com/bmacbuilds/founder-skill/releases/download/v1.6.1/founder-1.6.1.zip and say "Download this and
+  > https://github.com/bmacbuilds/founder-skill/releases/download/v1.6.2/founder-1.6.2.zip and say "Download this and
   > install it as a skill", then tap Save.
   >
   > On a computer with Claude Code, Founder runs its board as three separate members and its 100-buyer panel for real,
@@ -95,8 +98,8 @@ Where more than one row fits, use the first.
   it: never all of them at the start, and never again what you already read in this conversation.
 - **Founder is not installed here** (you were given the GitHub link, this file was saved on its own in an AI app,
   or `${CLAUDE_SKILL_DIR}` does not open): read each file named below from this release instead. Replace
-  `${CLAUDE_SKILL_DIR}/` with `https://github.com/bmacbuilds/founder-skill/blob/v1.6.1/founder/`.
-  If that will not open, try the same path on `https://raw.githubusercontent.com/bmacbuilds/founder-skill/v1.6.1/founder/`.
+  `${CLAUDE_SKILL_DIR}/` with `https://github.com/bmacbuilds/founder-skill/blob/v1.6.2/founder/`.
+  If that will not open, try the same path on `https://raw.githubusercontent.com/bmacbuilds/founder-skill/v1.6.2/founder/`.
 - **If a file still will not open,** say which one, carry on with the rules on this page where that is safe, and ask
   the person only if you must. Never use another release's files, and never invent what a file says.
 
@@ -140,10 +143,14 @@ give a short status: what is done, what is left, and the next step.
 ## Keeping it
 
 - **Claude Code:** the plugin, the install script or copying the folders, as the install section in MORE.md says:
-  `https://github.com/bmacbuilds/founder-skill/blob/v1.6.1/MORE.md#install-update-and-remove`.
-- **An AI app that can save skills** (the Claude app can): when they ask to keep Founder, save this file as a skill
-  if your app offers that, word for word: never retype, shorten or reword a line of it. Or they paste the ZIP link
-  above and say "Download this and install it as a skill". It is the whole skill: it reads the rest from this release.
+  `https://github.com/bmacbuilds/founder-skill/blob/v1.6.2/MORE.md#install-update-and-remove`.
+- **The Claude app:** Claude cannot save a skill to their account by itself, so never say it did. Give them
+  the ZIP, https://github.com/bmacbuilds/founder-skill/releases/download/v1.6.2/founder.zip, and the steps: **Customize → Skills → Upload**, then
+  choose the file. On a phone they can instead paste that link into a new chat, say "Download this and install it
+  as a skill", then tap Save. To update, the newest ZIP, the same way.
+- **ChatGPT:** on a Business, Enterprise, Healthcare or Edu plan, ChatGPT takes the same ZIP: **Plugins → Skills →
+  Add → Upload from your computer**, then choose it. OpenAI does not offer skill uploads on Free, Plus or Pro
+  (https://help.openai.com/en/articles/20001066-skills-in-chatgpt): there, they paste the link into a new chat each time, and say so plainly.
 - **Say what changed.** After any install, save or change to their setup, tell them in plain words: what changed,
   where, how to use it, and how to undo it.
 

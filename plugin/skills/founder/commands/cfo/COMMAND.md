@@ -31,9 +31,11 @@ what they told you before anything else, and say you saved it: the commands afte
 Ask for each of these in a message of its own, the name first, and only for what they have not told you:
 
 - **The business's name.** With none given, ask for it; if it has none yet, the report says "your business".
-- **Where it sells,** the state or country. The price here is before tax. Where tax is added at the till (US sales
-  tax), use the price before it; where shelf prices include it (VAT in the UK and the EU), take the tax out first.
-  Tax collected is never the business's money, so it is not in these numbers. Their accountant confirms the rate.
+- **Where it sells,** the state or country, and nothing else in that message: never ask in it whether their price
+  includes tax. Where it sells answers that. The price here is before tax. Where tax is added at the till (US sales
+  tax), their price is already before it; where shelf prices include it (VAT in the UK and the EU), take the tax out
+  first, and say in your next message which you did. Tax collected is never the business's money, so it is not in
+  these numbers. Their accountant confirms the rate.
 
 Write `founder/numbers.json` (shape: `example.json` in this folder, a walk-in
 matcha café). It needs:

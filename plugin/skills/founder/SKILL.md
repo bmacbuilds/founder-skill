@@ -1,7 +1,10 @@
 ---
 name: founder
-description: Eleven commands that test a business before you launch it: a board that applies three published frameworks, a competitor scout, a panel of simulated buyers, pricing, the offer, a CFO for the real margins, marketing, brand, operations, the launch, and the business plan with a verdict. And The OWN Framework, to build a personal brand people remember.
-argument-hint: "[what you want to do]"
+description: >-
+  Eleven commands that test a business before you launch it: a board that applies three published frameworks, a
+  competitor scout, a panel of simulated buyers, pricing, the offer, a CFO for the real margins, marketing, brand,
+  operations, the launch, and the business plan with a verdict. And The OWN Framework, to build a personal brand
+  people remember.
 ---
 
 # Founder
@@ -14,7 +17,7 @@ The promise: they describe the business; you put it through a board, a buyer pan
 numbers, each step built on the last; they leave with a business plan and a verdict computed from the numbers, and
 know what to check with real buyers and professionals before they spend.
 
-This is Founder 1.6.1. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
+This is Founder 1.6.2. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
 GitHub link: this file holds everything you need to start, and names the rest.
 
 ## Start: do what they asked
@@ -128,7 +131,10 @@ give a short status: what is done, what is left, and the next step.
 ## Keeping it
 
 - **Claude Code:** the plugin, the install script or copying the folders, as the install section in MORE.md says:
-  `https://github.com/bmacbuilds/founder-skill/blob/v1.6.1/MORE.md#install-update-and-remove`.
+  `https://github.com/bmacbuilds/founder-skill/blob/v1.6.2/MORE.md#install-update-and-remove`.
+- **ChatGPT:** on a Business, Enterprise, Healthcare or Edu plan, ChatGPT takes the same ZIP: **Plugins → Skills →
+  Add → Upload from your computer**, then choose it. OpenAI does not offer skill uploads on Free, Plus or Pro
+  (https://help.openai.com/en/articles/20001066-skills-in-chatgpt): there, they paste the link into a new chat each time, and say so plainly.
 - **Say what changed.** After any install, save or change to their setup, tell them in plain words: what changed,
   where, how to use it, and how to undo it.
 
