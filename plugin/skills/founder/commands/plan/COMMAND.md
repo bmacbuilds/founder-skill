@@ -77,7 +77,12 @@ prints the verdict and each check. The checks, all computed:
 The verdict needs three things: the price, what one unit costs and how many sell.
 When the person gave them, here or in an earlier message, write
 `founder/numbers.json` from them as `/founder-cfo` Step 1 says and carry on. With
-one missing, the verdict is Incomplete: ask for that one. Their own pay and their
+one missing, the verdict is Incomplete: ask for that one. When the one missing is
+how many sell, never ask what they hope for or want the plan to count on: a wish is
+not a sale. Name the smallest real sale that answers it, and ask them to bring back
+its result: "Sell your first ten loaves, then tell me how many sold and at what
+price. I'll finish the verdict from that." When they report it, write it as
+`sales_now`, work the four checks again and give the verdict. Their own pay and their
 tax are not checks: one line under the verdict says they are not counted.
 List the other missing sections with the skill that fills each. Do not fill a
 missing section yourself from guesses.
@@ -86,8 +91,11 @@ missing section yourself from guesses.
 
 Work the same four checks by hand, from the person's own numbers, and show the sum
 behind each: "Each loaf earns $9.00 - $2.55 = $6.45." Say once "checked by hand, not
-by the tool". The verdict is the one word the checks give: Profitable when every
-check with data passes, Not yet when one fails, Incomplete as above.
+by the tool". Every other figure you give (a what-if, how many customers they must
+keep, a payback) shows its sum the same way, or is left out: "30 x $4.00 = $120 a
+week now; $120 / $4.75 = 25.3, so keep 26 of your 30." A number they must reach is
+rounded up, never down. The verdict is the one word the checks give: Profitable when
+every check with data passes, Not yet when one fails, Incomplete as above.
 
 The full plan, when they ask for it, is what `compile.py` would write: the verdict and its
 checks, the key numbers, the idea, each section whose command ran, and the "Not done yet" list.

@@ -1,3 +1,14 @@
+# Founder 1.6.6
+
+- **Every number worked by hand now shows its sum,** so you can check it.
+- **The question you need to answer is always the last line.**
+- **An unfinished verdict asks for your first real sales,** and finishes itself from them.
+- **What an hour of your own work leaves you,** when you say how long one takes to make.
+- **The buyer panel talks about buyers, time and usage,** never the app's own controls.
+- **The call invitation says who Brian is,** and comes once your board is done.
+
+Free and open source (MIT), by Brian MacDonald. Get it at https://www.bmacbuilds.us/founder-skill
+
 # Founder 1.6.5
 
 - **Your real sales count for more than simulated buyers.** A business people already pay for no longer gets "Not yet" because a panel of made-up strangers would pass. The panel becomes a note.

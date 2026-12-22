@@ -104,7 +104,8 @@ A cost what-if (unit costs or a fixed cost) has no flag: copy `founder/numbers.j
 
 **If you cannot run code here,** work the same figures by hand from their inputs and show the sum
 behind each: what one unit leaves, the break-even, the week or month, and year 1. Say once "checked
-by hand, not by the tool". Give the what-ifs they ask for, not the whole table.
+by hand, not by the tool". Give the what-ifs they ask for, not the whole table, each
+with its sum: a figure with no sum beside it is left out.
 
 ## Step 3: the CFO's note
 
@@ -116,6 +117,10 @@ writes that file afresh, so after any rerun, add the note again.
   (usually the ramp, rent or the price), with the what-if that proves it.
 - **Cash**: how much money the founder needs before it pays for itself. If part of the
   startup spend is already spent, say so: the tool counts all of it.
+- **Their hour**, only when they said how long one unit takes them: what an hour of
+  their own work leaves, in one line with its sum ("A loaf takes 15 minutes of your
+  time: 4 an hour x $6.18 = $24.72 for an hour's work, before delivery"). Say that
+  line in your reply too. Never guess the time.
 - **Three ways to improve the margin**, each with the number it changes and by how
   much (run the what-if, do not guess).
 - Whether the board's conditions about money (`founder/board.md`) are met. If the board

@@ -46,10 +46,11 @@ when the person told you, outranks both.
 ## Step 2: what competitors charge
 
 From `founder/competitors.md` (or look them up now, from their own public price
-pages, with links): the price of the nearest substitutes for the same job. Note
-what each price includes, so you compare like with like. A matcha latte is
-compared with other matcha lattes and with the coffee it replaces, not with a tea
-bag.
+pages, with links): the price of the nearest substitutes for the same job. Look in
+their own town or area first, and go further only when it has no published price,
+saying so. Note what each price includes, so you compare like with like. A matcha
+latte is compared with other matcha lattes and with the coffee it replaces, not with
+a tea bag.
 
 ## Step 3: what the business needs
 

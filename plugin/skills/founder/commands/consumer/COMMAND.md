@@ -121,10 +121,12 @@ so trust the reasons more than the count.
    Nothing else in that reply: no profile, revenue table, new offer, name, board score or buy
    rate by segment.
 
-Before a 100-buyer run, tell the user it is 100 sub-agent calls and suggest
-`--quick` (20 buyers) for a first look. Sub-agents write one file each into
-`founder/panel/answers/`; in the default permission mode that is one approval per
-file, so suggest accept-edits mode (Shift+Tab) for the run.
+Before a 100-buyer run, say what it costs in the person's own words and offer 20
+for a first look: "All 100 buyers take about five times as long as 20, and five
+times the usage." That is all you say about how it runs. Never the app's own words
+in a reply: no "sub-agent", "agent call", "permission", "approval", "accept-edits",
+key names such as Shift+Tab, or flags such as `--quick`. Say nothing about tools,
+approvals or checks that did not run: do the check by hand and label it.
 
 ## Step 4: read it to the user
 
