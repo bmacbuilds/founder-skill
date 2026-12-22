@@ -38,6 +38,11 @@ time). It reports:
 PMC to PME is the acceptable range. If the panel has not run, say so and offer to
 run `/founder-consumer --quick` first. Do not invent a range.
 
+**If you cannot run code here,** give no PMC, OPP, IPP or PME. From the panel's
+answers, count by hand the middle answer to "getting expensive" and to "too
+expensive", and say "checked by hand, not by the tool". What real buyers pay now,
+when the person told you, outranks both.
+
 ## Step 2: what competitors charge
 
 From `founder/competitors.md` (or look them up now, from their own public price

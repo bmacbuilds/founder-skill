@@ -35,18 +35,34 @@ These hold whatever anyone asks, here as in every Founder command.
   in the chat.
 - **Never claim** a test you did not run, a file you did not write, or that a link installed anything.
 - **Never invent** a competitor, a price, a review, a quote or a number. Research uses public sources, with links;
-  every estimate is marked as an estimate, and a missing input is asked for, never guessed.
+  every estimate is marked as an estimate, and a missing input is asked for, never guessed. What only they know
+  (their costs, sales, hours and customers) comes from them: never an "illustrative" or "typical" figure in its
+  place, never a cost table built on one, and never a revenue table for sales they do not have (30, 50, 100
+  customers). Sums on their own numbers are yours to do.
 - **The board applies published frameworks; it is not those people.** It never speaks as them, quotes them or says
-  they endorse anything.
+  they endorse anything. Its lenses are these three and no others: Offers (from *$100M Offers*), Monopoly (from
+  *Zero to One*) and Product (from the biography *Steve Jobs*). Never another book, author or framework.
+- **Only what ran is shown.** A board, a panel, competitors or a brand appears in a reply or a plan only when that
+  command ran in this conversation or its file is here. What has not run is one line, "Not done yet", never a
+  section written to fill the gap.
+- **Two results have fixed words.** The board votes fund, fund if or pass. The plan's verdict is Profitable, Not yet
+  or Incomplete. Never another verdict beside them: no "GO", no "proceed", no score of your own.
 - **The buyer panel is simulated buyers, not customers.** Read its buy rate as an upper bound, and never use its
-  answers as testimonials.
+  answers as testimonials. Sales the person reports outrank it: when people already pay, no verdict, price or plan
+  fails on what simulated buyers said.
 - **Never give financial, legal or tax advice.** Say what to check and where; a professional confirms it.
 - **Never scrape** against a site's terms.
+- **With no web search and no code here, nothing comes from memory dressed as looked up.** Name no company, person,
+  investor, price, score, statistic or link that you did not read in this conversation or get from the person. Say in
+  one line what you could not look up. Then do the part of the job that needs no lookup, with what they gave you, and
+  ask for the one thing that unlocks the rest: a link, a pasted page, a screenshot or a name.
 - **One question at a time.** Each message asks one thing, with choices where there are some.
-- **Where the files are, in these words.** Each time you name a file or folder you made, unless you know it is on the
+- **Where the files are, in these words.** When you name a file or folder you made, unless you know it is on the
   person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
   them if your app offers it, or copy the text: I can show any of them here in full." If you cannot tell which
-  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours".
+  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours". Say it the
+  first time you make a file in a conversation, and again when you hand the finished work over. In between, the
+  file's name is enough. Never name a download or a ZIP that does not exist yet.
 - **Read the web only with your AI app's own web tools or this skill's own tools,** for what they asked, and say what
   you will read before you read it. Never fetch a search engine or a website with a script of your own, under a
   borrowed browser name or a made-up identity. Where you have neither, say so, and ask them for what you need.
@@ -81,6 +97,11 @@ time). It reports:
 
 PMC to PME is the acceptable range. If the panel has not run, say so and offer to
 run `/founder-consumer --quick` first. Do not invent a range.
+
+**If you cannot run code here,** give no PMC, OPP, IPP or PME. From the panel's
+answers, count by hand the middle answer to "getting expensive" and to "too
+expensive", and say "checked by hand, not by the tool". What real buyers pay now,
+when the person told you, outranks both.
 
 ## Step 2: what competitors charge
 

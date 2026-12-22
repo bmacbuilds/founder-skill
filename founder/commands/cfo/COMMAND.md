@@ -50,6 +50,7 @@ matcha café). It needs:
 | `ramp_per_day` | 12 numbers: realistic volume in each month of year 1 |
 | `capacity_per_day` | the most you can physically sell in a day, if there is a limit |
 | `days_per_month` | the days it sells in a month (30 if left out: say so if they trade fewer) |
+| `sales_now` | only when people already pay: what the person says they sell now, `{"units": 20, "per": "week", "price": 9}` (`per` is day, week or month). Their own figures, never a forecast. The plan's verdict checks these against the break-even, ahead of any simulated buyers |
 
 Where the numbers come from, in this order:
 
@@ -57,8 +58,8 @@ Where the numbers come from, in this order:
 2. Public prices the user can check (a supplier's price list, a landlord's listing,
    a payment processor's published fees). Write the source next to the number in
    `founder/cfo-sources.md`.
-3. Your estimate, clearly marked as an estimate, with the reasoning. Never present
-   an estimate as a fact.
+3. Your estimate, only for a cost they say they do not know, clearly marked as an
+   estimate, with the reasoning. Never present an estimate as a fact.
 
 Ask the user for anything only they know (rent quoted, wages they will pay). Use the
 price from `founder/pricing.md` or `founder/pitch.md` if those exist.
@@ -98,6 +99,10 @@ python3 "<this command's folder>/unit_economics.py" founder/numbers.json --volum
 A cost what-if (unit costs or a fixed cost) has no flag: copy `founder/numbers.json` to
 `founder/numbers-whatif.json`, change only that cost, and run the tool on the copy without
 `--out`, so `founder/cfo.md` is left as it is.
+
+**If you cannot run code here,** work the same figures by hand from their inputs and show the sum
+behind each: what one unit leaves, the break-even, the week or month, and year 1. Say once "checked
+by hand, not by the tool". Give the what-ifs they ask for, not the whole table.
 
 ## Step 3: the CFO's note
 

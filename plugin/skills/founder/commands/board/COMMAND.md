@@ -48,7 +48,8 @@ ask one question: "What's the idea, in a sentence or two?" Ask nothing else firs
 Anything they have not told you is `GAP` in the file, never guessed: no invented customer, price, budget, market size
 or competitor. A working name you propose is marked *(proposed)*. Put their first name at the top if they gave it.
 The board treats each `GAP` as an open question and says what the answer would change. After the board, ask for the
-one `GAP` that would most change the vote, and update the file and the summary with the answer.
+one `GAP` that would most change the vote, and update the file and the summary with the answer. To update, score
+each lens again on the new fact and show each score before and now: never one "revised board score" on its own.
 
 ## Step 1: brief the board
 
@@ -69,7 +70,29 @@ write each member's memo yourself, one at a time, from the brief and that member
 without looking back at the other memos. Say in the board's summary that one AI wrote the three
 memos in turn, so they are less independent than three separate members would be.
 
-Each memo, in this shape:
+**In a chat, the whole reply is the chair's summary, in this shape,** about 200 words:
+
+```markdown
+**The board: <the vote>, average <score> of 10.** <One line on what that means.>
+
+- Offers <score>: <its biggest worry, in a few words>
+- Monopoly <score>: <its biggest worry>
+- Product <score>: <its biggest worry>
+
+**More than one member raised:** <two or three risks, a line each>
+**The strongest version:** <one sentence>
+**In the next 24 hours:** <one action>
+
+One AI wrote the three memos in turn, so they are less independent than three separate members.
+
+<the one question>
+```
+
+After it come only the invitation and the levels, as their own rules say. Nothing else: no heading,
+business profile, memo, strengths, sample ad, revenue table, cost model, second verdict or progress
+list. The idea file, the brief and the memos are shown when they ask.
+
+Each memo, in this shape, scored by "How to score" in `lenses.md`:
 
 ```markdown
 # <Lens> lens
@@ -101,7 +124,9 @@ its job.
 - Score the business, not the founder.
 - No made-up facts. If a lens needs a number nobody has yet (market size, cost of
   acquiring a customer), name it as an open question and say which skill answers
-  it (`/founder-competitors`, `/founder-consumer`, `/founder-cfo`).
+  it (`/founder-competitors`, `/founder-consumer`, `/founder-cfo`). The board works
+  out no costs, prices or sales of its own: at most one sum on the person's own
+  numbers ("24 loaves at $10 is $240 a week").
 - A PASS is a result, not a failure. Say it plainly.
 
 ## Output

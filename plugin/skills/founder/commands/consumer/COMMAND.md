@@ -85,10 +85,41 @@ file its own reply with `PANEL save <id>` and the reply on stdin; `save` refuses
 anything that is not a valid answer. A buyer that fails twice is left out and
 counted in the results. Never write an answer for a buyer yourself.
 
-**Where you cannot start sub-agents** (an AI app or a chat without them), the panel cannot run:
-every buyer must answer from its own brief alone, and you never write an answer for a buyer
-yourself. Say so plainly, and offer what can run here instead: the board, the competitors, the
-pricing survey with real people, or the numbers.
+**Where you cannot start sub-agents** (an AI app or a chat without them), run a short panel of
+12 yourself. It is the one place you answer for buyers, and you say so. A rerun costs nothing
+here, so do not stop to ask first: run it, and offer to change the buyers or the pitch after.
+
+1. Write the pitch (Step 2): only what the person said they offer, in plain lines. Add nothing
+   to help it sell.
+2. Deal 12 cards before any buyer answers: a name, an age, a segment, a buying behaviour and
+   one doubt each. Deal by the shares (a 35% segment gets 4 of 12, and every segment and
+   behaviour gets at least one) and hand out the doubts in the order listed, round and round.
+   At least 4 of the 12 are hard to win: loyal to what they buy now, watching every dollar, or
+   with little need for it. A panel of fans tells the founder nothing.
+3. Answer for each buyer in turn, from its card and the pitch only. Most people do not buy most
+   things: a buyer buys only when the pitch as written answers that card's doubt. Nothing the
+   person hopes, and none of their earlier sales, goes into a buyer's answer.
+4. The whole reply, in this shape:
+
+```markdown
+**The pitch:** <the lines every buyer saw>
+
+1. <Name>, <age>, <segment>, <behaviour>. Doubt: <its doubt>. **Passes:** "<why, in their voice>"
+2. <and so on to 12, a line each, **Buys** or **Passes**>
+
+**<n> would buy, <m> would pass.**
+- Why they pass: <the top reasons, with how many gave each>
+- What would change the most minds: <the most repeated answer>
+- One thing to change: <one sentence>
+
+12 simulated buyers, played in turn by one AI. They are less independent than separate buyers,
+so trust the reasons more than the count.
+
+<One question: test that change on the same 12, or change the buyers or the pitch?>
+```
+
+   Nothing else in that reply: no profile, revenue table, new offer, name, board score or buy
+   rate by segment.
 
 Before a 100-buyer run, tell the user it is 100 sub-agent calls and suggest
 `--quick` (20 buyers) for a first look. Sub-agents write one file each into
@@ -105,6 +136,25 @@ file, so suggest accept-edits mode (Shift+Tab) for the run.
 4. What would flip a no: the most repeated answers.
 5. One sentence on what to change before spending money, and which skill does it
    (pricing, offer, marketing).
+
+If the person already sells this, say so beside the count: real sales outrank the
+panel, which then only shows how the pitch reads to strangers.
+
+## Step 5: when few buy, test the change
+
+A panel that says no is where the offer gets better. When fewer than 1 in 4 buy, or
+the person changes the offer after a run:
+
+1. Change the pitch by what the most buyers said would change their mind, and only
+   with something the person says they can offer. If you do not know, ask: one question.
+2. Put the new pitch to the same buyers. Save it as `founder/pitch-2.md`, then
+   `PANEL --dir founder/panel-2 init --customer founder/customer.json --pitch
+   founder/pitch-2.md --n <the same n> --seed <the seed in founder/panel/panel.json>`
+   and run it as in Step 3 with `--dir founder/panel-2` on every command. Same seed,
+   same cards: only the pitch changed. In a chat, the same 12 cards.
+3. Report before and after, side by side: "Before: 0 of 20 would buy. After, with a
+   loaf to try and weeks you can skip: 6 of 20." Then who moved and why, and the
+   reason that still stops the rest.
 
 ## Honest limits, say them once
 

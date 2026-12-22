@@ -13,10 +13,14 @@ The checks:
     1. each unit earns money before fixed costs        (founder/numbers.json)
     2. year 1 makes an operating profit                 (founder/numbers.json)
     3. break-even fits inside capacity, if capacity is given
-    4. enough of the buyer panel buys                   (founder/panel/results.json, --min-buy-rate, default 25%)
+    4. people buy. Paid sales the founder reports outrank simulated buyers: with "sales_now" in
+       founder/numbers.json ({"units": 20, "per": "week", "price": 9}) the check is those sales against the
+       break-even, and the panel becomes a note. With no sales yet, enough of the buyer panel buys
+       (founder/panel/results.json, --min-buy-rate, default 25%).
 
     python3 compile.py                      # reads ./founder, writes ./founder/business-plan.md
     python3 compile.py --dir path/to/founder --min-buy-rate 0.3
+    python3 compile.py --panel founder/panel-2   # the panel run on the offer they are going with
     python3 compile.py --check              # print the verdict and exit 0 (Profitable) or 1
 """
 
@@ -77,14 +81,53 @@ def _strip_h1(text):
     return "\n".join(("#" + l) if l.startswith("#") else l for l in lines).strip()
 
 
-def verdict(d, min_buy_rate=0.25):
-    """Return (verdict, checks, numbers, panel). checks = [(ok, text)]."""
+PER_MONTH = {"week": 52 / 12.0, "month": 1.0}  # how many of each fit in a month; a day uses days_per_month
+
+
+def _plain(v):
+    return ("{:,.2f}".format(v)).rstrip("0").rstrip(".")
+
+
+def sales_now(spec):
+    """The paid sales the founder reports, or None. {"units": 20, "per": "week", "price": 9}: their own figures,
+    never a forecast. 'per' is day, week or month; without it the sales are reported but not checked."""
+    s = (spec or {}).get("sales_now")
+    try:
+        return s if float(s["units"]) > 0 else None
+    except (TypeError, KeyError, ValueError):
+        return None
+
+
+def _sales_check(sales, numbers, days):
+    """(ok, text) for check 4 from reported sales: they reach the break-even or they do not. ok is None (a note,
+    not a check) when the sales have no day, week or month to compare with."""
+    units, per = float(sales["units"]), str(sales.get("per", "")).lower()
+    try:
+        at = " at $%.2f" % float(sales["price"])
+    except (TypeError, KeyError, ValueError):
+        at = ""
+    be = numbers["breakeven_per_day"]
+    if per not in ("day", "week", "month"):
+        return None, "People have paid: %s so far%s (the founder's own figure)." % (_plain(units), at)
+    said = "People already pay: %s a %s%s (the founder's own figure)." % (_plain(units), per, at)
+    if math.isinf(be):
+        return False, said + " Break-even is never reached at this price."
+    in_month = days if per == "day" else PER_MONTH[per]
+    be_per = be * days / in_month
+    return units >= be_per, "%s Break-even is %s a %s." % (said, _plain(be_per), per)
+
+
+def verdict(d, min_buy_rate=0.25, panel_dir=None):
+    """Return (verdict, checks, numbers, panel). checks = [(ok, text)]; ok is None for a note, which is shown
+    with the checks and never passes or fails the verdict."""
     checks = []
-    numbers = panel = None
+    numbers = panel = sales = None
     raw = _read(os.path.join(d, "numbers.json"))
     if raw:
         ue = _load_unit_economics()
-        numbers = ue.analyse(json.loads(raw))
+        spec = json.loads(raw)
+        numbers = ue.analyse(spec)
+        sales = sales_now(spec)
         u = numbers["unit"]
         c = numbers["contribution"]
         checks.append((c > 0, "Each %s earns $%.2f before fixed costs (%.0f%% contribution)." % (u, c, numbers["contribution_pct"] * 100)
@@ -97,34 +140,50 @@ def verdict(d, min_buy_rate=0.25):
             fits = not math.isinf(be) and be <= float(cap)
             checks.append((fits, "Break-even is %s against a capacity of %s." % (
                 "never reached" if math.isinf(be) else breakeven_words(be, u), cap)))
-    raw = _read(os.path.join(d, "panel", "results.json"))
+    raw = _read(os.path.join(panel_dir or os.path.join(d, "panel"), "results.json"))
     if raw:
         panel = json.loads(raw)
+    if sales:  # real sales outrank simulated buyers: they are the check, and the panel is a note
+        checks.append(_sales_check(sales, numbers, float(spec.get("days_per_month", 30))))
+        try:
+            if abs(float(sales["price"]) - numbers["price"]) > 0.005:
+                checks.append((None, "The plan's price is $%.2f and buyers pay $%.2f now: the new price is not"
+                               " tested on them yet." % (numbers["price"], float(sales["price"]))))
+        except (TypeError, KeyError, ValueError):
+            pass
+        if panel:
+            checks.append((None, "%d of %d simulated buyers buy: a note on the pitch, not a check, because real"
+                           " sales outrank it." % (panel["buys"], panel["answered"])))
+    elif panel:
         r = panel["buy_rate"]
         checks.append((r >= min_buy_rate, "%d of %d simulated buyers buy (%.0f%%, the bar is %.0f%%)." % (
             panel["buys"], panel["answered"], r * 100, min_buy_rate * 100)))
     if numbers is None:
         v = "Incomplete"
-    elif all(ok for ok, _ in checks):
+    elif all(ok for ok, _ in checks if ok is not None):
         v = "Profitable"
     else:
         v = "Not yet"
     return v, checks, numbers, panel
 
 
-def compile_plan(d, min_buy_rate=0.25):
+def _mark(ok):
+    return "note:" if ok is None else "✓" if ok else "✗"
+
+
+def compile_plan(d, min_buy_rate=0.25, panel_dir=None):
     idea = _read(os.path.join(d, "idea.md"))
     name = None
     if idea:
         first = idea.splitlines()[0]
         name = first[2:].strip() if first.startswith("# ") else None
-    v, checks, numbers, panel = verdict(d, min_buy_rate)
+    v, checks, numbers, panel = verdict(d, min_buy_rate, panel_dir)
     title = name or (numbers["business"] if numbers and numbers.get("business") else "Your business")
     L = ["# %s · Business plan" % title, ""]
     L.append("**Verdict: %s**" % v)
     L.append("")
     for ok, text in checks:
-        L.append("- %s %s" % ("✓" if ok else "✗", text))
+        L.append("- %s %s" % (_mark(ok), text))
     if v == "Incomplete":
         L.append("- No numbers yet. Run /founder-cfo, then compile again.")
     L.append("")
@@ -164,18 +223,19 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--dir", default="founder")
     ap.add_argument("--min-buy-rate", type=float, default=0.25)
+    ap.add_argument("--panel", help="the folder of the panel run to check (default: <dir>/panel)")
     ap.add_argument("--check", action="store_true", help="print the verdict only; exit 0 if Profitable")
     ap.add_argument("--out", help="default: <dir>/business-plan.md")
     a = ap.parse_args(argv)
     if not os.path.isdir(a.dir):
         print("error: no %s/ folder here. Run the other founder skills first." % a.dir, file=sys.stderr)
         return 2
-    v, text = compile_plan(a.dir, a.min_buy_rate)
+    v, text = compile_plan(a.dir, a.min_buy_rate, a.panel)
     if a.check:
-        _, checks, _, _ = verdict(a.dir, a.min_buy_rate)
+        _, checks, _, _ = verdict(a.dir, a.min_buy_rate, a.panel)
         print("Verdict: %s" % v)
         for ok, t in checks:
-            print("  %s %s" % ("✓" if ok else "✗", t))
+            print("  %s %s" % (_mark(ok), t))
         return 0 if v == "Profitable" else 1
     out = a.out or os.path.join(a.dir, "business-plan.md")
     with open(out, "w", encoding="utf-8") as fh:

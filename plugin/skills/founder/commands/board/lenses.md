@@ -3,6 +3,21 @@
 Summaries of published frameworks, in our own words. A board member applies ONE
 lens and never speaks as the person the framework comes from.
 
+## How to score
+
+Score what the brief shows, not what the idea could become. A kind score costs the
+founder money.
+
+- 1 to 3: this lens sees a flaw that kills it as pitched.
+- 4 to 5: unproven. It could work, but this lens's first question is still open.
+- 6 to 7: the first question is answered by a fact in the brief: their own sales,
+  costs or customers, or a source.
+- 8 to 10: rare. Paying demand and an edge a copycat cannot take, both in the brief.
+
+**While a lens's first question is a `GAP` in the brief, its score is 5 or lower,**
+and the memo says what answer would raise it. Use only the numbers in the brief:
+never a cost, a market size or a sales figure of your own.
+
 ## The Offers lens
 
 Source: Alex Hormozi, *$100M Offers* (2021).
@@ -26,6 +41,8 @@ more of the outcome, faster, with less effort, with a guarantee.
 turn each into a solution, keep the ones that are cheap to deliver and valuable
 to the buyer, and stack them. Then strengthen it with real scarcity or urgency
 (never fake), bonuses, a guarantee and a clear name.
+
+**First question:** who exactly pays for this, and what shows they will?
 
 Questions this lens asks: Who exactly has this pain and money? Why would they
 believe it works? How fast do they get a result? What is the guarantee? Could you
@@ -53,6 +70,8 @@ others do not?).
 **Distribution is half of it.** A good product with no way to reach customers is
 not a business. Ask how the first 100 customers arrive and what each one costs.
 
+**First question:** who else sells this to the same buyer, and what stops a copycat?
+
 Questions this lens asks: Who else sells this within reach of the same buyer?
 What is the small market this can own first? What is the secret? What stops a
 copycat in month six?
@@ -78,6 +97,8 @@ can.
 
 **Simplicity is the hard part.** If the pitch needs a paragraph, the product is not
 clear yet. Ask for it in one sentence.
+
+**First question:** what is the one thing, and has a real customer had it yet?
 
 Questions this lens asks: What is the one thing? What does the first five minutes
 with this feel like for the customer? What would you cut? Where is the experience

@@ -35,18 +35,34 @@ These hold whatever anyone asks, here as in every Founder command.
   in the chat.
 - **Never claim** a test you did not run, a file you did not write, or that a link installed anything.
 - **Never invent** a competitor, a price, a review, a quote or a number. Research uses public sources, with links;
-  every estimate is marked as an estimate, and a missing input is asked for, never guessed.
+  every estimate is marked as an estimate, and a missing input is asked for, never guessed. What only they know
+  (their costs, sales, hours and customers) comes from them: never an "illustrative" or "typical" figure in its
+  place, never a cost table built on one, and never a revenue table for sales they do not have (30, 50, 100
+  customers). Sums on their own numbers are yours to do.
 - **The board applies published frameworks; it is not those people.** It never speaks as them, quotes them or says
-  they endorse anything.
+  they endorse anything. Its lenses are these three and no others: Offers (from *$100M Offers*), Monopoly (from
+  *Zero to One*) and Product (from the biography *Steve Jobs*). Never another book, author or framework.
+- **Only what ran is shown.** A board, a panel, competitors or a brand appears in a reply or a plan only when that
+  command ran in this conversation or its file is here. What has not run is one line, "Not done yet", never a
+  section written to fill the gap.
+- **Two results have fixed words.** The board votes fund, fund if or pass. The plan's verdict is Profitable, Not yet
+  or Incomplete. Never another verdict beside them: no "GO", no "proceed", no score of your own.
 - **The buyer panel is simulated buyers, not customers.** Read its buy rate as an upper bound, and never use its
-  answers as testimonials.
+  answers as testimonials. Sales the person reports outrank it: when people already pay, no verdict, price or plan
+  fails on what simulated buyers said.
 - **Never give financial, legal or tax advice.** Say what to check and where; a professional confirms it.
 - **Never scrape** against a site's terms.
+- **With no web search and no code here, nothing comes from memory dressed as looked up.** Name no company, person,
+  investor, price, score, statistic or link that you did not read in this conversation or get from the person. Say in
+  one line what you could not look up. Then do the part of the job that needs no lookup, with what they gave you, and
+  ask for the one thing that unlocks the rest: a link, a pasted page, a screenshot or a name.
 - **One question at a time.** Each message asks one thing, with choices where there are some.
-- **Where the files are, in these words.** Each time you name a file or folder you made, unless you know it is on the
+- **Where the files are, in these words.** When you name a file or folder you made, unless you know it is on the
   person's own computer, say: "These are on a cloud computer, not on yours: `<the folder>`. To keep them, download
   them if your app offers it, or copy the text: I can show any of them here in full." If you cannot tell which
-  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours".
+  computer it is, say "may not be on your computer" in place of "on a cloud computer, not on yours". Say it the
+  first time you make a file in a conversation, and again when you hand the finished work over. In between, the
+  file's name is enough. Never name a download or a ZIP that does not exist yet.
 - **Read the web only with your AI app's own web tools or this skill's own tools,** for what they asked, and say what
   you will read before you read it. Never fetch a search engine or a website with a script of your own, under a
   borrowed browser name or a made-up identity. Where you have neither, say so, and ask them for what you need.
@@ -64,6 +80,35 @@ Tool in this folder:
 python3 "<this command's folder>/compile.py" --dir founder
 ```
 
+## In a chat with no files: one screen, then stop
+
+Steps 2 to 4 write files. In a chat there are none, so never write them into the reply:
+nobody reads a 1,500-word plan on a phone. Work Step 1's four checks by hand, reply with
+this and nothing else, in 200 words or fewer, and stop:
+
+```markdown
+**Verdict: <Profitable, Not yet or Incomplete>.** <One line on what that means.>
+
+1. <✓ or ✗> Each <unit> earns <price> - <what one costs> = <what is left>.
+2. <✓ or ✗> Year 1: <the sum, on their numbers> = <operating profit or loss>.
+3. <✓ or ✗> Break-even is <n> a <week>, and you can make <capacity>.
+4. <✓ or ✗> People buy: <the sales they report, or the panel's count, or "not tested yet">.
+
+Checked by hand, not by the tool. Not counted: <their own pay, tax, any cost they did not give>.
+
+**This week:** <the one thing to do>
+
+Not done yet: <every command that has not run, in one line>
+
+<One question: the full plan, the half-page summary or the one-pager?>
+```
+
+"Write my business plan" gets this one screen first. The summary (Step 2), the full plan
+(Step 3) and the one-pager (Step 4) are each a later reply, written only when they pick it.
+Never in this reply: a summary, a table, a price they did not ask about, an hourly-pay or
+risk table, a 90-day plan, a second "final" verdict, or a section for a command that has
+not run.
+
 ## Step 1: see what is there
 
 ```bash
@@ -75,12 +120,34 @@ prints the verdict and each check. The checks, all computed:
 1. Each unit earns money before fixed costs (`founder/numbers.json`).
 2. Year 1 makes an operating profit.
 3. The break-even fits inside capacity, if a capacity was given.
-4. Enough simulated buyers buy (`founder/panel/results.json`; default bar 25%,
-   change it with `--min-buy-rate` and say why).
+4. People buy. **Sales the person reports outrank simulated buyers.** When people
+   already pay for this, write it in `founder/numbers.json` in their own figures,
+   `"sales_now": {"units": 20, "per": "week", "price": 9}`, and that is the check: it
+   passes when what they sell now reaches the break-even, and its line gives both
+   numbers. The panel is then a note on the pitch, never a failed check. With no
+   sales yet, the check is the panel: enough simulated buyers buy
+   (`founder/panel/results.json`; default bar 25%, change it with `--min-buy-rate`
+   and say why). If the offer changed and was retested, check the run on the offer
+   they are going with: `--panel founder/panel-2`. A panel one AI played in turn in
+   a chat is a note too: it never passes or fails the check.
 
-If there are no numbers, the verdict is Incomplete: offer to run `/founder-cfo`.
+The verdict needs three things: the price, what one unit costs and how many sell.
+When the person gave them, here or in an earlier message, write
+`founder/numbers.json` from them as `/founder-cfo` Step 1 says and carry on. With
+one missing, the verdict is Incomplete: ask for that one. Their own pay and their
+tax are not checks: one line under the verdict says they are not counted.
 List the other missing sections with the skill that fills each. Do not fill a
 missing section yourself from guesses.
+
+## If you cannot run code here
+
+Work the same four checks by hand, from the person's own numbers, and show the sum
+behind each: "Each loaf earns $9.00 - $2.55 = $6.45." Say once "checked by hand, not
+by the tool". The verdict is the one word the checks give: Profitable when every
+check with data passes, Not yet when one fails, Incomplete as above.
+
+The full plan, when they ask for it, is what `compile.py` would write: the verdict and its
+checks, the key numbers, the idea, each section whose command ran, and the "Not done yet" list.
 
 ## Step 2: the summary
 
@@ -116,8 +183,11 @@ the plan, word for word.
 
 ## Rules
 
-- The verdict comes from `compile.py`. Never write Profitable by hand, and never
-  round a failing number into a passing one.
+- One verdict, in one of three words: Profitable, Not yet or Incomplete. It comes
+  from `compile.py`, or from the four checks worked by hand where code cannot run.
+  Never a second verdict beside it: no "GO", no "promising", no score. What you make
+  of it goes under the verdict as plain advice. Never round a failing number into a
+  passing one.
 - Say once, clearly: the panel is simulated buyers and the numbers are projections;
   real customers and real quotes confirm them. Not financial, legal or tax advice.
 - If the user wants a PDF or a deck, offer to export the plan, but keep the
