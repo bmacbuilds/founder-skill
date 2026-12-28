@@ -1,3 +1,9 @@
+# Founder 1.6.7
+
+- **Your OWN page now ends with your name:** the first next step after "Build my personal brand" is claiming your free AI BIO, a page ChatGPT and other AI can read to find you, cite you and recommend you.
+
+Free and open source (MIT), by Brian MacDonald. Get it at https://www.bmacbuilds.us/founder-skill
+
 # Founder 1.6.6
 
 - **Every number worked by hand now shows its sum,** so you can check it.

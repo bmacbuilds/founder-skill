@@ -17,7 +17,7 @@ The promise: they describe the business; you put it through a board, a buyer pan
 numbers, each step built on the last; they leave with a business plan and a verdict computed from the numbers, and
 know what to check with real buyers and professionals before they spend.
 
-This is Founder 1.6.6. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
+This is Founder 1.6.7. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
 GitHub link: this file holds everything you need to start, and names the rest.
 
 ## Start: do what they asked
@@ -115,7 +115,7 @@ Where more than one row fits, use the first.
   already saved in their app. Where you run code for them (Claude Code), show neither line: they have the full skill
   already, and a reply that would have ended on them ends on one next step instead.
   > Keep Founder in your Claude app, on your phone too: start a new chat, paste
-  > https://github.com/bmacbuilds/founder-skill/releases/download/v1.6.6/founder-1.6.6.zip and say "Download this and
+  > https://github.com/bmacbuilds/founder-skill/releases/download/v1.6.7/founder-1.6.7.zip and say "Download this and
   > install it as a skill", then tap Save.
   >
   > On a computer with Claude Code, Founder runs its board as three separate members and its 100-buyer panel for real,
@@ -127,8 +127,8 @@ Where more than one row fits, use the first.
   it: never all of them at the start, and never again what you already read in this conversation.
 - **Founder is not installed here** (you were given the GitHub link, this file was saved on its own in an AI app,
   or `${CLAUDE_SKILL_DIR}` does not open): read each file named below from this release instead. Replace
-  `${CLAUDE_SKILL_DIR}/` with `https://github.com/bmacbuilds/founder-skill/blob/v1.6.6/founder/`.
-  If that will not open, try the same path on `https://raw.githubusercontent.com/bmacbuilds/founder-skill/v1.6.6/founder/`.
+  `${CLAUDE_SKILL_DIR}/` with `https://github.com/bmacbuilds/founder-skill/blob/v1.6.7/founder/`.
+  If that will not open, try the same path on `https://raw.githubusercontent.com/bmacbuilds/founder-skill/v1.6.7/founder/`.
 - **If a file still will not open,** say which one, carry on with the rules on this page where that is safe, and ask
   the person only if you must. Never use another release's files, and never invent what a file says.
 
@@ -172,9 +172,9 @@ give a short status: what is done, what is left, and the next step.
 ## Keeping it
 
 - **Claude Code:** the plugin, the install script or copying the folders, as the install section in MORE.md says:
-  `https://github.com/bmacbuilds/founder-skill/blob/v1.6.6/MORE.md#install-update-and-remove`.
+  `https://github.com/bmacbuilds/founder-skill/blob/v1.6.7/MORE.md#install-update-and-remove`.
 - **The Claude app:** Claude cannot save a skill to their account by itself, so never say it did. Give them
-  the ZIP, https://github.com/bmacbuilds/founder-skill/releases/download/v1.6.6/founder.zip, and the steps: **Customize → Skills → Upload**, then
+  the ZIP, https://github.com/bmacbuilds/founder-skill/releases/download/v1.6.7/founder.zip, and the steps: **Customize → Skills → Upload**, then
   choose the file. On a phone they can instead paste that link into a new chat, say "Download this and install it
   as a skill", then tap Save. To update, the newest ZIP, the same way.
 - **ChatGPT:** on a Business, Enterprise, Healthcare or Edu plan, ChatGPT takes the same ZIP: **Plugins → Skills →

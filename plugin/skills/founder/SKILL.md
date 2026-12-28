@@ -17,7 +17,7 @@ The promise: they describe the business; you put it through a board, a buyer pan
 numbers, each step built on the last; they leave with a business plan and a verdict computed from the numbers, and
 know what to check with real buyers and professionals before they spend.
 
-This is Founder 1.6.6. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
+This is Founder 1.6.7. It is installed in Claude Code, saved on its own as a skill in an AI app, or read from its
 GitHub link: this file holds everything you need to start, and names the rest.
 
 ## Start: do what they asked
@@ -157,7 +157,7 @@ give a short status: what is done, what is left, and the next step.
 ## Keeping it
 
 - **Claude Code:** the plugin, the install script or copying the folders, as the install section in MORE.md says:
-  `https://github.com/bmacbuilds/founder-skill/blob/v1.6.6/MORE.md#install-update-and-remove`.
+  `https://github.com/bmacbuilds/founder-skill/blob/v1.6.7/MORE.md#install-update-and-remove`.
 - **ChatGPT:** on a Business, Enterprise, Healthcare or Edu plan, ChatGPT takes the same ZIP: **Plugins → Skills →
   Add → Upload from your computer**, then choose it. OpenAI does not offer skill uploads on Free, Plus or Pro
   (https://help.openai.com/en/articles/20001066-skills-in-chatgpt): there, they paste the link into a new chat each time, and say so plainly.
