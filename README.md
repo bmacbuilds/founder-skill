@@ -4,7 +4,7 @@ Test a business before you launch it, in Claude or ChatGPT: a board, simulated b
 
 Part of the Ownbox Free Skills Library: https://www.ownbox.app/free-skills
 
-Bonus: claim your free AI Bio so ChatGPT and other AI can find you, cite you and recommend you before someone else takes your name: https://aibio.site
+Bonus: claim your free AI BIO so ChatGPT and other AI can find you, cite you and recommend you before someone else takes your name: https://aibio.site
 
 ## What would you like to do?
 
@@ -14,7 +14,7 @@ Bonus: claim your free AI Bio so ChatGPT and other AI can find you, cite you and
 4. **Write my business plan.** Bring what you have, even rough notes.
 5. **Show me what Founder can do.**
 
-Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/founder-skill/v1.6.7/founder/SKILL.md
+Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/founder-skill/v1.7.0/founder/SKILL.md
 
 **What it sends:** nothing to us. Founder has no server, no account, no analytics and no tracking.
 

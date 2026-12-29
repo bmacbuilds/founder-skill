@@ -1,3 +1,11 @@
+# Founder 1.7.0
+
+- **Say "AI BIO" and it writes yours:** a free page ChatGPT and other AI can read to find you, cite you and recommend you. You paste it at https://aibio.site/import, and nothing goes live until you publish.
+- **One short invitation instead of six,** once in a chat and only after the work is done.
+- **A calmer ending:** the board and your OWN page close with one next step, not a list of offers. Say `Prep my call` when you want a call.
+
+Free and open source (MIT), by Brian MacDonald. Get it at https://www.bmacbuilds.us/founder-skill
+
 # Founder 1.6.7
 
 - **Your OWN page now ends with your name:** the first next step after "Build my personal brand" is claiming your free AI BIO, a page ChatGPT and other AI can read to find you, cite you and recommend you.
